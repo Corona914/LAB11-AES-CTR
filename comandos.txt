@@ -1,0 +1,17 @@
+# 1. Generar clave
+
+python3 aes_ctr.py genkey --bits 256 --out mi_clave.key
+
+
+
+
+# 2. Cifrar cualquier archivo (PDF, DOCX, imagen...)
+
+python3 aes_ctr.py encrypt documento.pdf documento.enc --keyfile mi_clave.key
+
+
+
+
+# 3. Descifrar y recuperar el archivo original
+
+python3 aes_ctr.py decrypt documento.enc recuperado.pdf --keyfile mi_clave.key
